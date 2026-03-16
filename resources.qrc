@@ -1,0 +1,11 @@
+<RCC>
+    <qresource prefix="/qml">
+        <file>qml/Main.qml</file>
+        <file>qml/MapView.qml</file>
+        <file>qml/DownloadPanel.qml</file>
+        <file>qml/SearchBar.qml</file>
+        <file>qml/BookmarkPanel.qml</file>
+        <file>qml/StatusBar.qml</file>
+        <file>qml/ZoomControls.qml</file>
+    </qresource>
+</RCC>
